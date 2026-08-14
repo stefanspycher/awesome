@@ -91,6 +91,7 @@ Entries are added via a [Claude Code skill](https://github.com/stefanspycher/awe
 
 - [An Open API Service Indexing Awesome Lists of Open Source Software](https://awesome.ecosyste.ms/) - API service that indexes and searches across awesome lists of open-source software.
 - [Awesome](https://github.com/sindresorhus/awesome) - A curated list of awesome lists covering hundreds of topics, the meta-list this format is based on.
+- [Awesome Lists](https://awesomelists.io/) - A directory of curated Awesome Lists spanning AI, software, open data, security, and other technical domains.
 
 ## Mind and Motivation
 
