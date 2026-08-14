@@ -1,0 +1,11 @@
+{
+  "name": "awesome",
+  "private": true,
+  "description": "A curated, personal list of awesome things.",
+  "scripts": {
+    "lint": "awesome-lint"
+  },
+  "devDependencies": {
+    "awesome-lint": "^0.19.0"
+  }
+}
