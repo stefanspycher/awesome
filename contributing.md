@@ -10,7 +10,7 @@ This list is maintained by Stefan via a Claude Code skill (`awesome-list`), not 
 
 - One entry per line.
 - `Name` is the resource's actual title (page title or project name), not the URL.
-- Description is a single concise sentence explaining what the resource is or why it's worth keeping — not marketing copy.
+- Description is a single concise sentence explaining what the resource is or why it's worth keeping, not marketing copy.
 - No duplicate URLs anywhere in the list.
 
 ## Category conventions
