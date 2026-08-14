@@ -6,7 +6,12 @@ Entries are added via a [Claude Code skill](https://github.com/stefanspycher/awe
 
 ## Contents
 
+- [3D Models](#3d-models)
 - [Meta](#meta)
+
+## 3D Models
+
+- [1975 Porsche 911 930 Turbo](https://sketchfab.com/3d-models/free-1975-porsche-911-930-turbo-8568d9d14a994b9cae59499f0dbed21e) - Free, high-quality 3D model of a 1975 Porsche 911 930 Turbo.
 
 ## Meta
 
